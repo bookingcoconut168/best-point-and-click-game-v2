@@ -1,0 +1,30 @@
+/* Wren and the Tide-Lamp — page chrome only; the game paints itself on canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0b1020;
+  overflow: hidden;
+}
+#stage {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#game {
+  width: min(100vw, 160vh);
+  height: min(100vh, 62.5vw);
+  display: block;
+  background: #101736;
+  cursor: default;
+  image-rendering: auto;
+}
+#fallback {
+  display: none;
+  position: absolute;
+  color: #e8ddc0;
+  font: 16px/1.5 Georgia, serif;
+  text-align: center;
+}
